@@ -95,15 +95,15 @@ Program menerapkan konsep dasar pemrograman:
 
 ![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/a83deb63f27db17c6374f67c312762e53c27d337/WhatsApp%20Image%202026-12-04%20at%2010.11.46.jpeg?raw=true)
 
-![Figma](?raw=true)
+![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.11.47.jpeg?raw=true)
 
-![Figma](?raw=true)
+![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.11.51.jpeg?raw=true)
 
-![Figma](?raw=true)
+![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.12.02.jpeg?raw=true)
 
-![Figma](?raw=true)
+![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.12.04.jpeg?raw=true)
 
-![Figma](?raw=true)
+![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.12.05.jpeg?raw=true)
 
 ![Figma](?raw=true)
 
