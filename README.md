@@ -93,20 +93,28 @@ Program menerapkan konsep dasar pemrograman:
 
 ## 8.Mockup (ui)
 
+## registrasi
 ![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/a83deb63f27db17c6374f67c312762e53c27d337/WhatsApp%20Image%202026-12-04%20at%2010.11.46.jpeg?raw=true)
 
+## Login
 ![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.11.47.jpeg?raw=true)
 
+## login
 ![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.11.51.jpeg?raw=true)
 
+## Pinjam Buku
+![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/a31f0251e00460ae8f9618af0be96c0dc30f5a87/WhatsApp%20Image%202026-12-04%20at%2010.11.58.jpeg?raw=true)
+
+## Daftar buku
 ![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.12.02.jpeg?raw=true)
 
+## Pinjam buku
 ![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.12.04.jpeg?raw=true)
 
+## Kembalikan buku
 ![Figma](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/c9c1272c309842d2ad0a781fc601be8f43ede866/WhatsApp%20Image%202026-12-04%20at%2010.12.05.jpeg?raw=true)
 
-![Figma](?raw=true)
-
+----
 
 ## 9. Kesimpulan
 
