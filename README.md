@@ -1,1 +1,103 @@
-# Projek-Kejuruan-PPLG
+
+# PERPUSTAKAAN MINI 21
+
+**Nama :** Ardiansyah Saputra  
+**Kelas :** X-PPLG  
+**Projek :** Kejuruan  
+**Absen :** 3
+
+---
+
+## 1. Deskripsi Projek
+
+Perpustakaan Mini 21 merupakan aplikasi perpustakaan digital sederhana yang dibuat untuk mempermudah pengguna dalam melihat koleksi buku, melakukan peminjaman, dan mengembalikan buku.
+
+Aplikasi ini memiliki sistem pengelolaan status buku dan perhitungan denda keterlambatan.
+
+## 2. Tujuan Aplikasi
+
+- Mempermudah pengguna melihat koleksi buku.
+- Mempermudah proses peminjaman buku.
+- Mempermudah proses pengembalian buku.
+- Mengetahui status ketersediaan buku.
+- Menghitung denda keterlambatan.
+
+## 3. Fitur Aplikasi
+
+### A. Halaman Selamat Datang
+Menampilkan identitas aplikasi dan pilihan masuk menggunakan akun Google atau akun biasa.
+
+### B. Login Akun
+Pengguna dapat masuk menggunakan nama pengguna dan password.
+
+### C. Login Google
+Menyediakan halaman untuk memasukkan alamat Gmail dan nama pengguna.
+
+### D. Daftar Buku
+Menampilkan 10 koleksi buku beserta nama penulis dan status ketersediaannya.
+
+### E. Peminjaman Buku
+Pengguna memasukkan nomor buku dan nama peminjam. Sistem memeriksa ketersediaan buku sebelum peminjaman.
+
+### F. Pengembalian Buku
+Pengguna memasukkan nomor buku dan lama peminjaman. Sistem memproses pengembalian buku.
+
+### G. Sistem Denda
+- Maksimal peminjaman: 7 hari.
+- Denda keterlambatan: Rp2.000 per hari.
+- Denda dihitung berdasarkan jumlah hari keterlambatan.
+
+## 4. Daftar Koleksi Buku
+
+1. Laskar Pelangi
+2. Bumi Manusia
+3. Filosofi Teras
+4. Negeri 5 Menara
+5. Pulang
+6. Atomic Habits
+7. Clean Code
+8. Laut Bercerita
+9. Cantik Itu Luka
+10. Bumi
+
+## 5. Alur Penggunaan Aplikasi
+
+1. Membuka aplikasi.
+2. Masuk melalui halaman login.
+3. Melihat daftar buku.
+4. Memilih buku yang ingin dipinjam.
+5. Memasukkan nomor buku dan nama peminjam.
+6. Sistem memproses peminjaman.
+7. Mengembalikan buku melalui menu pengembalian.
+8. Memasukkan lama peminjaman.
+9. Sistem menghitung denda jika terlambat.
+10. Status buku diperbarui menjadi tersedia.
+
+## 6. Teknologi yang Digunakan
+
+- Python
+- Figma
+- GitHub
+
+## 7. Konsep Pemrograman
+
+Program menerapkan konsep dasar pemrograman:
+
+- Variabel
+- Tipe data
+- Operator
+- Percabangan (if, elif, else)
+- Perulangan (for dan while)
+- List atau array
+- Function atau fungsi
+
+## 8. Kesimpulan
+
+Perpustakaan Mini 21 merupakan aplikasi perpustakaan digital sederhana yang membantu pengguna dalam mengelola peminjaman dan pengembalian buku.
+
+Proyek ini dibuat sebagai penerapan pembelajaran pemrograman Python dan perancangan UI/UX dalam Projek Kejuruan.
+
+---
+
+**Dibuat oleh Ardiansyah Saputra**  
+**Kelas X-PPLG | Absen 3**
