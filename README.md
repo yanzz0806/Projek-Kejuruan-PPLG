@@ -91,7 +91,24 @@ Program menerapkan konsep dasar pemrograman:
 - List atau array
 - Function atau fungsi
 
-## 8. Kesimpulan
+## 8.Mockup (ui)
+
+![Figma](?raw=true)
+
+![Figma](?raw=true)
+
+![Figma](?raw=true)
+
+![Figma](?raw=true)
+
+![Figma](?raw=true)
+
+![Figma](?raw=true)
+
+![Figma](?raw=true)
+
+
+## 9. Kesimpulan
 
 Perpustakaan Mini 21 merupakan aplikasi perpustakaan digital sederhana yang membantu pengguna dalam mengelola peminjaman dan pengembalian buku.
 
