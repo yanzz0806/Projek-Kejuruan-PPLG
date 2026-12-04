@@ -116,7 +116,17 @@ Program menerapkan konsep dasar pemrograman:
 
 ----
 
-## 9. Kesimpulan
+## 9.Use case Diagram
+
+![Use case diagram](?raw=true)
+
+## 10. coding
+
+[Lihat Source Code Python](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/ed689b75365c3fe4ab898560aa16d1e9fa16469f/apk%20uas%20perpustakan.py)
+
+![output](?raw=true)
+
+## 11. Kesimpulan
 
 Perpustakaan Mini 21 merupakan aplikasi perpustakaan digital sederhana yang membantu pengguna dalam mengelola peminjaman dan pengembalian buku.
 
