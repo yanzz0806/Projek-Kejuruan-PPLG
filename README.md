@@ -118,13 +118,37 @@ Program menerapkan konsep dasar pemrograman:
 
 ## 9.Use case Diagram
 
-![Use case diagram](?raw=true)
+![Use case diagram](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/Use_Case_Diagram_SIPUS.png?raw=true)
+
+---
 
 ## 10. coding
 
 [Lihat Source Code Python](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/ed689b75365c3fe4ab898560aa16d1e9fa16469f/apk%20uas%20perpustakan.py)
 
-![output](?raw=true)
+## fitur admin
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20admin%20(1).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20admin%20(2).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20admin%20(3).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20admin%20(4).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20admin%20(5).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20admin%20(6).png?raw=true)
+
+## fitur user
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20user%20(1).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20user%20(2).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20user%20(3).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20user%20(4).png?raw=true)
+
+![output](https://github.com/yanzz0806/Projek-Kejuruan-PPLG/blob/4228a8f8dffeb5e02171a383b5d17ba38b53e9e2/fitur%20user.png?raw=true)
 
 ## 11. Kesimpulan
 
